@@ -15,7 +15,7 @@ Risk analysis and model for 30,000 credit card customers, built the way a bank a
 - Gradient boosting model: **AUC 0.80** (logistic regression baseline 0.77)
 - The riskiest 20% of customers hold **54%** of next month's defaults
 - A cost-based cutoff catches **81%** of defaulters
-- Tableau-ready scored output and a PySpark version of the pipeline
+- [Live Tableau Public dashboard](https://public.tableau.com/app/profile/durga.prasad.gundepalli/viz/CreditCardDefaultRiskAnalysis_17972854920410/CreditCardDefaultRiskWhoWillMissNextMonthsPayment) and a PySpark version of the pipeline
 
 ## Tools
 
@@ -26,4 +26,4 @@ Risk analysis and model for 30,000 credit card customers, built the way a bank a
 **Practices:** data quality, data governance, A/B testing, Agile
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/durgaprasad-gundepalli) · idurgaprasad70@gmail.com
+[LinkedIn](https://www.linkedin.com/in/durgaprasad-gundepalli) · [Tableau Public](https://public.tableau.com/app/profile/durga.prasad.gundepalli) · idurgaprasad70@gmail.com
